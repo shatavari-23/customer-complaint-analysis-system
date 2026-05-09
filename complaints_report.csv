@@ -1,0 +1,61 @@
+id,customer_name,category_id,issue_detail,created_at,status,priority
+1,Aarav,1,Charged twice for the same order,2026-05-09 14:04:45,Open,High
+2,Zoya,3,App crashes when clicking checkout,2026-05-09 14:04:45,Resolved,Low
+3,Priya,2,App crashes when clicking checkout,2026-05-09 14:04:45,Resolved,Medium
+4,Arjun,1,Refund not processed after 10 days,2026-05-09 14:04:45,Open,Low
+5,Myra,3,Wrong item received in the package,2026-05-09 14:04:45,Open,Medium
+6,Myra,3,Cannot login to my account,2026-05-09 14:04:45,Open,Medium
+7,Aarav,2,App crashes when clicking checkout,2026-05-09 14:04:45,Open,High
+8,Vihaan,4,Refund not processed after 10 days,2026-05-09 14:04:45,Open,High
+9,Vihaan,1,Damaged product delivered,2026-05-09 14:04:45,Resolved,High
+10,Myra,3,Wrong item received in the package,2026-05-09 14:04:45,Open,Low
+11,Ananya,2,Coupon code not working at checkout,2026-05-09 14:06:50,Open,High
+12,Ananya,4,Charged twice for the same order,2026-05-09 14:06:50,Open,Medium
+13,Aarav,4,Website is very slow on mobile,2026-05-09 14:06:50,Resolved,Low
+14,Zoya,1,Charged twice for the same order,2026-05-09 14:06:50,Open,Medium
+15,Myra,3,Delayed delivery for over a week,2026-05-09 14:06:50,Open,High
+16,Ananya,4,Support team not responding to emails,2026-05-09 14:06:50,Resolved,Medium
+17,Vihaan,2,Support team not responding to emails,2026-05-09 14:06:50,Open,Medium
+18,Arjun,4,App crashes when clicking checkout,2026-05-09 14:06:50,Open,High
+19,Myra,3,Cannot login to my account,2026-05-09 14:06:50,Open,Low
+20,Rahul,2,App crashes when clicking checkout,2026-05-09 14:06:50,Open,High
+21,Vihaan,3,Delayed delivery for over a week,2026-05-09 14:06:50,Resolved,Low
+22,Rahul,1,Charged twice for the same order,2026-05-09 14:06:50,Open,Low
+23,Ishaan,2,Charged twice for the same order,2026-05-09 14:06:50,Resolved,Low
+24,Rahul,1,Charged twice for the same order,2026-05-09 14:06:50,Resolved,Medium
+25,Myra,4,Charged twice for the same order,2026-05-09 14:06:50,Open,High
+26,Vihaan,3,Charged twice for the same order,2026-05-09 14:06:50,Resolved,High
+27,Zoya,3,Coupon code not working at checkout,2026-05-09 14:06:50,Open,High
+28,Myra,1,Coupon code not working at checkout,2026-05-09 14:06:50,Open,Medium
+29,Aarav,2,Charged twice for the same order,2026-05-09 14:06:50,Resolved,Medium
+30,Ananya,4,Cannot login to my account,2026-05-09 14:06:50,Open,Medium
+31,Zoya,4,Delayed delivery for over a week,2026-05-09 14:06:50,Open,High
+32,Zoya,4,Support team not responding to emails,2026-05-09 14:06:50,Open,High
+33,Myra,4,App crashes when clicking checkout,2026-05-09 14:06:50,Open,Low
+34,Myra,4,Refund not processed after 10 days,2026-05-09 14:06:50,Open,Medium
+35,Vihaan,3,Refund not processed after 10 days,2026-05-09 14:06:50,Resolved,High
+36,Ananya,4,Website is very slow on mobile,2026-05-09 14:06:50,Open,Medium
+37,Priya,2,Coupon code not working at checkout,2026-05-09 14:06:50,Resolved,High
+38,Myra,4,App crashes when clicking checkout,2026-05-09 14:06:50,Resolved,High
+39,Ananya,3,Wrong item received in the package,2026-05-09 14:06:50,Open,Low
+40,Ananya,4,Refund not processed after 10 days,2026-05-09 14:06:50,Open,High
+41,Ananya,1,Support team not responding to emails,2026-05-09 14:06:50,Open,Medium
+42,Sanya,2,Delayed delivery for over a week,2026-05-09 14:06:50,Resolved,Medium
+43,Vihaan,1,Damaged product delivered,2026-05-09 14:06:50,Resolved,Low
+44,Ishaan,1,Delayed delivery for over a week,2026-05-09 14:06:50,Resolved,Low
+45,Ananya,1,Damaged product delivered,2026-05-09 14:06:50,Resolved,Medium
+46,Priya,4,Delayed delivery for over a week,2026-05-09 14:06:50,Open,Low
+47,Rahul,3,Support team not responding to emails,2026-05-09 14:06:50,Resolved,Medium
+48,Aarav,2,Charged twice for the same order,2026-05-09 14:06:50,Resolved,Medium
+49,Aarav,3,Support team not responding to emails,2026-05-09 14:06:50,Resolved,High
+50,Sanya,4,Website is very slow on mobile,2026-05-09 14:06:50,Open,Low
+51,Ananya,4,Damaged product delivered,2026-05-09 14:06:50,Open,Medium
+52,Vihaan,4,Damaged product delivered,2026-05-09 14:06:50,Resolved,Medium
+53,Arjun,2,Charged twice for the same order,2026-05-09 14:06:50,Open,Medium
+54,Myra,2,Support team not responding to emails,2026-05-09 14:06:50,Open,Low
+55,Zoya,4,Charged twice for the same order,2026-05-09 14:06:50,Open,Low
+56,Ananya,1,Refund not processed after 10 days,2026-05-09 14:06:50,Open,High
+57,Vihaan,4,Website is very slow on mobile,2026-05-09 14:06:50,Open,High
+58,Aarav,2,Charged twice for the same order,2026-05-09 14:06:50,Resolved,Medium
+59,Zoya,2,Support team not responding to emails,2026-05-09 14:06:50,Resolved,High
+60,Myra,2,App crashes when clicking checkout,2026-05-09 14:06:50,Resolved,High
